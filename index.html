@@ -1,11 +1,87 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="nl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Battle Bus Hub | Fortnite</title>
+
+  <link rel="stylesheet" href="style.css">
+  </head>
 <body>
-    
+  <header>
+    <div class="menu">
+      <p>Battle Bus Hub</p>
+
+      <button type="button" id="open-login">Inloggen</button>
+
+      <nav aria-label="Hoofdnavigatie">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="#item-shop">Item Shop</a>
+        <a href="#player-status">Player Status</a>
+        <a href="#community-news">Community News</a>
+      </nav>
+    </div>
+
+    <img class="banner" src="battle-bus-header.jpg" alt="">
+  </header>
+
+  <main>
+    <h2>Wat vind je hier?</h2>
+
+    <div class="kaarten">
+      <article id="item-shop">
+        <h3>Item Shop</h3>
+        <p>Check de Item Shop uit wat er nu te halen is</p>
+      </article>
+
+      <article id="player-status">
+        <h3>Player Status</h3>
+        <p>Hier kan je eigen rank, gespeelde potjes en overwinningen zien. Je kan ook fcns of andere cups volgen en de pro players status volgen/zien.</p>
+      </article>
+
+      <article id="community-news">
+        <h3>Community News</h3>
+        <p>Ontdek evenementen en hoogtepunten uit de Fortnite-community.</p>
+      </article>
+    </div>
+  </main>
+
+  <dialog id="login-popup" aria-labelledby="login-titel">
+    <div class="login-kop">
+      <h2 id="login-titel">Inloggen</h2>
+      <button type="button" id="sluit-login">Sluiten</button>
+    </div>
+
+    <p>Vul hier uw e-mailadres en wachtwoord.</p>
+
+    <form id="inlogformulier" method="dialog">
+      <label for="email">E-mailadres</label>
+      <input id="email" type="email" autocomplete="username" required autofocus>
+
+      <label for="wachtwoord">Wachtwoord</label>
+      <input id="wachtwoord" type="password" autocomplete="current-password" required>
+
+      <button class="login-hoofdknop" type="submit">Inloggen</button>
+      <p>Geen account? <button class="login-wissel" type="button" id="toon-registratie">Registreren</button></p>
+    </form>
+
+    <form id="registratieformulier" method="dialog" hidden>
+      <label for="registratie-email">E-mailadres</label>
+      <input id="registratie-email" type="email" autocomplete="username" required>
+
+      <label for="registratie-wachtwoord">Wachtwoord</label>
+      <input id="registratie-wachtwoord" type="password" autocomplete="new-password" minlength="8" required>
+
+      <label for="herhaal-wachtwoord">Herhaal wachtwoord</label>
+      <input id="herhaal-wachtwoord" type="password" autocomplete="new-password" required>
+
+      <button class="login-hoofdknop" type="submit">Account aanmaken</button>
+      <p>Al een account? <button class="login-wissel" type="button" id="toon-inloggen">Inloggen</button></p>
+    </form>
+
+    <p id="login-melding" role="status"></p>
+  </dialog>
+
+  <script src="login.js"></script>
 </body>
 </html>
