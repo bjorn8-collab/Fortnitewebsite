@@ -125,4 +125,169 @@ header {
   align-items: center;       
   padding: 0 20px;          
   box-sizing: border-box;    
+body {
+  margin: 0;
+  background: #11152f;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header,
+article {
+  background: #1c2345;
+}
+
+.menu,
+main,
+article {
+  padding: 16px;
+}
+
+.menu p {
+  margin: 0 0 12px;
+  font-weight: bold;
+}
+
+
+nav,
+.kaarten {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  padding: 8px 12px;
+  background-color: #e8efff;
+  color: #142550;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background-color: #c9d9ff;
+  text-decoration: underline;
+}
+
+nav a[aria-current] {
+  background-color: #f9db45;
+}
+
+.banner {
+  display: block;
+  width: 100%;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+}
+
+article {
+  flex-grow: 1;
+  min-width: 180px;
+}
+
+article h3 {
+  margin: 0;
+}
+
+.menu {
+  position: relative;
+}
+
+.menu p {
+  padding-right: 100px;
+}
+
+#open-login {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 6px;
+  background-color: #f9db45;
+  color: #142550;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.menu nav {
+  margin-top: 20px;
+}
+
+#login-popup {
+  box-sizing: border-box;
+  width: min(420px, calc(100% - 32px));
+  padding: 22px;
+  border: 1px solid #53618e;
+  border-radius: 12px;
+  background: #1c2345;
+  color: white;
+}
+
+#login-popup::backdrop {
+  background: rgb(9 12 30 / 75%);
+}
+
+.login-kop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.login-kop h2 {
+  margin: 0;
+}
+
+#login-popup label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+#login-popup input {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 9px;
+  border: 1px solid #8290b8;
+  border-radius: 6px;
+  font: inherit;
+}
+
+#login-popup button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.login-hoofdknop,
+#sluit-login {
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #e8efff;
+  color: #142550;
+}
+
+#login-popup .login-hoofdknop {
+  width: 100%;
+  background: #f9db45;
+  font-weight: bold;
+}
+
+.login-wissel {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f9db45;
+  text-decoration: underline;
+}
+
+#login-melding:empty {
+  margin: 0;
 }
