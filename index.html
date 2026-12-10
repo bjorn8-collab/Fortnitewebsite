@@ -14,7 +14,7 @@
     <div class="menu">
       <p>Battle Bus Hub</p>
 
-      <button type="button" id="open-login">Inloggen</button>
+      <button type="button" id="open-login" commandfor="login-popup" command="show-modal">Inloggen</button>
 
       <nav aria-label="Hoofdnavigatie">
         <a href="index.html" aria-current="page">Home</a>
@@ -51,7 +51,7 @@
   <dialog id="login-popup" aria-labelledby="login-titel">
     <div class="login-kop">
       <h2 id="login-titel">Inloggen</h2>
-      <button type="button" id="sluit-login">Sluiten</button>
+      <button type="button" id="sluit-login" commandfor="login-popup" command="close">Sluiten</button>
     </div>
 
     <p>Vul hier uw e-mailadres en wachtwoord.</p>
@@ -84,7 +84,7 @@
     <p id="login-melding" role="status"></p>
   </dialog>
 
-  <script src="login.js"></script>
+ 
 </body>
 
 </html>
