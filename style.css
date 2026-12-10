@@ -164,3 +164,55 @@ article h3 {
 #login-melding:empty {
   margin: 0;
 }
+
+.site-footer .footer-inhoud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px 63px;
+  padding-bottom: 20px;
+}
+
+.site-footer h2 {
+  margin: 0 0 5px;
+  font-size: 1.3rem;
+}
+
+.site-footer nav,
+.site-footer address {
+  display: grid;
+  gap: 10px;
+}
+
+.site-footer address {
+  font-style: normal;
+}
+
+.site-footer {
+  margin-top: 32px;
+  padding: 25px;
+  background-color: #1c2345;
+  color: #ffffffdc;
+  text-align: center;
+}
+
+.site-footer h2,
+.site-footer a,
+.site-footer a:visited,
+.site-footer .footer-copyright {
+  color: #f9db45;
+}
+
+.site-footer nav a {
+  padding: 0;
+  background: transparent;
+  text-decoration: underline;
+}
+
+
+.site-footer .footer-copyright {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid #11152f;
+  font-size: 0.9rem;
+}
