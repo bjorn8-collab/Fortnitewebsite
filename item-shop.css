@@ -1,4 +1,3 @@
-
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -88,7 +87,8 @@ h1 {
   color: #03f5cc;
 }
 
-html, body {
+html,
+body {
   height: 100%;
   margin: 0;
 }
@@ -109,7 +109,7 @@ footer {
   padding: 20px;
 }
 
-.ondertitel{
+.ondertitel {
   text-align: center;
 
 }
@@ -125,4 +125,33 @@ header {
   align-items: center;
   padding: 0 20px;
   box-sizing: border-box;
+}
+
+nav,
+.kaarten {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  padding: 8px 12px;
+  background-color: #e8efff;
+  color: #142550;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 1%;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  letter-spacing: 1px;
 }
